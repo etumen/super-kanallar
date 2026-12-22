@@ -1,0 +1,16 @@
+name: History read-only pilot
+on:
+  push:
+    branches: [test/history-address-check]
+    paths: ['history_pilot.py', '.github/workflows/history-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -u history_pilot.py
