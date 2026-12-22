@@ -1,41 +1,43 @@
 name: Update Stream Link
-
 on:
   schedule:
-    # Her 3 saatte bir otomatik çalışır
     - cron: '0 */3 * * *'
-  workflow_dispatch: # Actions sekmesinden elle tetikleme imkanı sağlar
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: refresh-sporb
+  cancel-in-progress: false
 
 jobs:
-  run-script:
+  sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
         with:
-          python-version: '3.11'
-
-      - name: Install dependencies
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_refresh.py
+      - name: Generate candidates without touching the live file
+        timeout-minutes: 4
+        continue-on-error: true
         run: |
-          python -m pip install --upgrade pip
-          pip install playwright
+          python -m pip install playwright requests
           playwright install chromium --with-deps
-
-      - name: Run goals.py script
+          timeout 135s python goals.py --output candidate.m3u > "$RUNNER_TEMP/generator.log" 2>&1
+      - name: Verify channel URLs and media
+        run: python refresh.py sporb
+      - name: Publish only the checked file
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python goals.py --github-token "$GITHUB_TOKEN"
-
-      - name: Commit and push changes
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add sporb
-          git diff --staged --quiet || (git commit -m "Auto update stream link [skip ci]" && git push https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }})
+          set -eu
+          file=sporb
+          git diff --quiet -- "$file" && exit 0
+          sha=$(git rev-parse "HEAD:$file")
+          base64 -w0 "$file" | jq -Rs --arg sha "$sha" --arg msg "Refresh verified streams in $file" '{content:.,sha:$sha,branch:"main",message:$msg}' | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" --input - --jq .commit.sha

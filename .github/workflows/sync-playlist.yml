@@ -7,82 +7,30 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sync-playlist
+  group: refresh-boncuk
   cancel-in-progress: false
 
 jobs:
   sync:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 15
     steps:
-      - name: Validate and sync boncuk
-        shell: python
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_refresh.py
+      - name: Verify channel URLs and media
+        run: python refresh.py boncuk
+      - name: Publish only the checked file
         env:
           GH_TOKEN: ${{ github.token }}
-          SOURCE_REPO: ugur2941/b-t-n-kanallar
-          PLAYLIST: boncuk
         run: |
-          import base64, ipaddress, json, os, subprocess
-          from urllib.parse import urlsplit
-          from urllib.request import urlopen
-
-          def validate(data):
-              lines = data.decode("utf-8-sig").splitlines()
-              if not lines or lines[0].strip() != "#EXTM3U":
-                  raise ValueError("Invalid M3U header")
-              count = 0
-              pending = False
-              for n, raw in enumerate(lines[1:], 2):
-                  line = raw.strip()
-                  if not line or line.startswith(("#EXTVLCOPT:", "#EXT-X-USER-AGENT:", "#EXT-X-REFERER:", "#EXT-X-ORIGIN:")):
-                      continue
-                  if line.startswith("#EXTINF:"):
-                      if pending or not line.partition(",")[2].strip():
-                          raise ValueError(f"Invalid channel at line {n}")
-                      pending = True
-                      continue
-                  u = urlsplit(line)
-                  if not pending or u.scheme not in ("http", "https") or not u.hostname or u.username is not None or u.port == 0:
-                      raise ValueError(f"Invalid stream at line {n}")
-                  host = u.hostname.rstrip(".")
-                  try:
-                      addr = ipaddress.ip_address(host)
-                  except ValueError:
-                      if "." not in host or host.endswith((".localhost", ".local")) or any(c.isspace() for c in host):
-                          raise ValueError(f"Invalid host at line {n}")
-                  else:
-                      if not addr.is_global:
-                          raise ValueError(f"Non-public address at line {n}")
-                  pending = False
-                  count += 1
-              if pending or not count:
-                  raise ValueError("Incomplete or empty playlist")
-              return count
-
-          def sync():
-              path = os.environ["PLAYLIST"]
-              endpoint = "repos/" + os.environ["GITHUB_REPOSITORY"] + "/contents/" + path
-              current = json.loads(subprocess.check_output(["gh", "api", endpoint + "?ref=main"]))
-              old = base64.b64decode(current["content"])
-              url = "https://raw.githubusercontent.com/" + os.environ["SOURCE_REPO"] + "/main/" + path
-              with urlopen(url, timeout=30) as response:
-                  if response.status != 200 or response.url != url:
-                      raise ValueError("Unexpected upstream response")
-                  data = response.read(1000001)
-              if len(data) > 1000000:
-                  raise ValueError("Playlist too large")
-              count = validate(data)
-              if count * 5 < validate(old) * 4:
-                  raise ValueError("Channel count dropped by more than 20%, keeping previous playlist")
-              print(f"Validated {count} channels")
-              if data == old:
-                  print("No changes")
-                  return
-              payload = dict(branch="main", message="Sync " + path + " from upstream",
-                             sha=current["sha"], content=base64.b64encode(data).decode())
-              result = subprocess.check_output(["gh", "api", "--method", "PUT", endpoint, "--input", "-", "--jq", ".commit.sha"],
-                                               input=json.dumps(payload).encode())
-              print("Updated", result.decode().strip())
-
-          sync()
+          set -eu
+          file=boncuk
+          git diff --quiet -- "$file" && exit 0
+          sha=$(git rev-parse "HEAD:$file")
+          base64 -w0 "$file" | jq -Rs --arg sha "$sha" --arg msg "Refresh verified streams in $file" '{content:.,sha:$sha,branch:"main",message:$msg}' | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" --input - --jq .commit.sha
