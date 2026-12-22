@@ -193,7 +193,7 @@ def family_candidates(rows, feeds, check):
                 re.fullmatch(r'/checklist/[a-zA-Z0-9_.-]+\.m3u8', a.path) and not a.query):
                 yield Entry(row.name,'https://'+host+a.path,sample.headers,-1,-1)
 
-def refresh(text, candidates, check=status):
+def refresh(text, candidates, check=status, eligible=None):
     lines, rows = parse(text)
     sources = [lookup(src) for src in candidates]
     sources.append(lookup(family_candidates(rows,candidates,check)))
@@ -208,7 +208,7 @@ def refresh(text, candidates, check=status):
     results = []
     def choose(row):
         before = check(row)
-        if before == 'OK':
+        if before == 'OK' or (eligible is not None and before not in eligible):
             return before,None
         seen = set()
         for group in sources:
@@ -284,9 +284,13 @@ def main(path):
             candidates.append(public_tr())
         except (ValueError,OSError,http.client.HTTPException,RuntimeError):
             print('Public TR fallback unavailable')
-    if not any(candidates):
+    if not any(candidates) and path!='sporb':
         raise RuntimeError('No valid input sources')
-    output,stats,report = refresh(original,candidates)
+    if path=='sporb':
+        from sporb_fallback import renew
+        output,stats,report = renew(original,candidates)
+    else:
+        output,stats,report = refresh(original,candidates)
     if primary:
         # Preserve verified additions from the original upstream without dropping local entries.
         existing = {key(row.name) for row in parse(original)[1]}
