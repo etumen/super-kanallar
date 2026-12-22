@@ -31,7 +31,10 @@ https://vavoo.to/vavoo-iptv/play/66217962033a2d3e9c47f
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 2-A.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 2-A
-https://2i4.d72577a9dd0ec71.cfd/b2/mono.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/2509466191.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 3.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 3
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
@@ -46,7 +49,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/4000315601.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports Max-1.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports Max-1
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
@@ -139,7 +145,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivenba.m3u8
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-name="S Sport-A" group-title="S Sports",S Sport-A
-https://2i4.d72577a9dd0ec71.cfd/ss/mono.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/2123273598.m3u8
 #EXTINF:-1 tvg-name="S Sport 2" group-title="S Sports",S Sport 2
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
