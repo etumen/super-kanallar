@@ -10,7 +10,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 group-title="ULUSAL" tvg-id="Kanal D.tr" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/euro-d-buyuk.png" ,Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 group-title="ULUSAL" tvg-id="Now Tv.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzeswylV2HHekCcNOAXDxMOhDzAsB76BEVUg&s" ,Now Tv
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+https://kool.ws/kool-iptv/play/2578197593a87a0ba68631
 #EXTINF:-1 group-title="ULUSAL" tvg-id="Now Tv a.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzeswylV2HHekCcNOAXDxMOhDzAsB76BEVUg&s" ,Now Tv a
 http://80.253.255.35:8000/play/a05q
 #EXTINF:-1 group-title="ULUSAL" tvg-id="Atv.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwKX4QdYT5RVP8s6-jimRtQmOBRc7NZKJzW60d1l8TyA&s=10" ,Atv
@@ -20,7 +20,7 @@ https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=7uwoyq6usvp2&app=7ddc255a-ef47-
 #EXTINF:-1 group-title="ULUSAL" tvg-id="TV 8,5.tr" tvg-logo="https://cdn.technettv.com/channel/33958/logo_256.png" ,TV8.5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_480p.m3u8?&sid=7tra76g4cefx&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3
 #EXTINF:-1 group-title="ULUSAL" tvg-id="TV 360.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT08PBqIxhJZYK9Q4vWp5Fnk97N_g3yXFeT3lZeQ71yzg&s=10" ,TV 360
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+https://kool.ws/kool-iptv/play/1893598000587432322459
 #EXTINF:-1 group-title="ULUSAL" tvg-id="KANAL 7.tr" tvg-logo="https://cdn.technettv.com/channel/29485/logo_256_1733831753.png" ,Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 group-title="HABER" tvg-id="TRT HABER.tr" tvg-logo="https://cdn.technettv.com/channel/20623/logo_256_1699961936.png" ,TRT Haber
@@ -60,7 +60,7 @@ https://kool.ws/kool-iptv/play/1098172953a40c7864dfeb
 #EXTINF:-1 group-title="HABER" tvg-id="Haber61.tr" tvg-logo="https://cdn.technettv.com/channel/29520/logo_256_1733832303.jpg" ,Haber 61
 https://cdn1-haber61tv.yayin.com.tr/haber61tv/haber61tv/playlist.m3u8
 #EXTINF:-1 group-title="SPOR" tvg-id="A SPOR.tr" tvg-logo="https://cdn.technettv.com/channel/33860/logo_256.png" ,z-A Spor
-https://css.d6e3eds5e065t5.help/aspor/tracks-v1a1/mono.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 #EXTINF:-1 group-title="SPOR" tvg-id="HT Spor.tr" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" ,Ht Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor_1080p.m3u8?ex=0&sid=8hqpuxm84z3d&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
 #EXTINF:-1 group-title="SPOR" tvg-id="Trt Spor.tr" tvg-logo="https://img.piri.net/mnresize/720/-/piri/upload/3/2025/4/29/4520f283-tv8ia0wkv0an5e9s38tzse.jpeg" ,Trt Spor
@@ -68,13 +68,13 @@ https://trt.daioncdn.net/trtspor/master.m3u8?app=web
 #EXTINF:-1 group-title="SPOR" tvg-id="EKOL SPORTS.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/c4ca1fe1-e4ef-496a-9e97-b41a55910e43.png" ,Ekol Sport
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
 #EXTINF:-1 group-title="SPOR" tvg-id="TraceSports.tr" tvg-logo="https://www.campaignasia.com/media/CAS/TraceSports.jpg" ,Trace Sports
-https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8t
 #EXTINF:-1 group-title="SPOR" tvg-id="FBTV.tr" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kG04jzq7wxoRvUmeqFO1zzt6CDop8OltgqJ9E9PXj1PuU=s900-c-k-c0x00ffffff-no-rj" ,FBTV
 https://fbtv.fenerbahce.org/fenerbahcetv.stream/playlist.m3u8
 #EXTINF:-1 group-title="HABER" tvg-id="TV 100.tr" tvg-logo="https://cdn.technettv.com/channel/22926/logo_256_1707397437.png" ,TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
-#EXTINF:-1 group-title="ULUSAL" tvg-id="TLC.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/0de9fa25-120c-4b52-b460-e078531f6988.png" ,TLC
-http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:C0:8F:65&stream=197429&extension=ts&play_token=K6dnYNtVcu
+#EXTINF:-1 group-title="ULUSAL" tvg-id="TLC.tr" tvg-logo="https://img-tlctv.mncdn.com/logo.png" ,TLC
+https://kool.ws/kool-iptv/play/951448076791f1a254e7c
 #EXTINF:-1 group-title="ULUSAL" tvg-id="DMAX.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/6a63a310-1f7d-4d5c-b377-1e497f5b3610.png" ,DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 #EXTINF:-1 group-title="ULUSAL" tvg-id="A2.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/fee44d61-2476-40ae-89eb-f51a7428789d.png" ,A2
