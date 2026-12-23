@@ -235,7 +235,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
 #EXTINF:-1 tvg-name="Tjk Tv" group-title="Ulusal ve Diğer Kanallar",Tjk Tv
-https://tjktv-live.tjk.org/tjktv.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/2322888064.m3u8
 #EXTINF:-1 tvg-name="Trt 1" group-title="Ulusal ve Diğer Kanallar",Trt 1
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-name="Trt Spor" group-title="Ulusal ve Diğer Kanallar",Trt Spor
