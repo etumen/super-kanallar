@@ -1,0 +1,66 @@
+name: Sync SinemaPlus (experiment)
+
+on:
+  push:
+    branches: [main, codex-sinemaplus-experiment-20261224]
+    paths:
+      - '.github/workflows/sync-sinemaplus.yml'
+      - 'sync_sinemaplus.py'
+      - 'test_sinemaplus.py'
+  schedule:
+    - cron: '20 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sinemaplus-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate catalog parser and HEAD-only test
+        run: python -m unittest -v test_sinemaplus
+      - name: Check upstream change and channel endpoint headers
+        run: |
+          set -euo pipefail
+          python sync_sinemaplus.py | tee "$RUNNER_TEMP/sinemaplus-summary.txt"
+          cat "$RUNNER_TEMP/sinemaplus-summary.txt" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sinemaplus-status
+          path: sinemaplus-status.json
+          retention-days: 7
+
+  publish-report:
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: sinemaplus-status
+      - name: Publish only isolated status report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=sinemaplus-status.json
+          git diff --quiet -- "$file" && exit 0
+          sha=$(git rev-parse "HEAD:$file")
+          base64 -w0 "$file" | jq -Rs --arg sha "$sha" --arg msg 'Update SinemaPlus experiment status' '{content:.,sha:$sha,branch:"main",message:$msg}' | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" --input - --jq .commit.sha
