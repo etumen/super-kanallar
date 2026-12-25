@@ -76,7 +76,7 @@ https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 #EXTINF:-1 group-title="ULUSAL" tvg-id="TLC.tr" tvg-logo="https://img-tlctv.mncdn.com/logo.png" ,TLC
 https://kool.ws/kool-iptv/play/951448076791f1a254e7c
 #EXTINF:-1 group-title="ULUSAL" tvg-id="DMAX.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/6a63a310-1f7d-4d5c-b377-1e497f5b3610.png" ,DMAX
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 #EXTINF:-1 group-title="ULUSAL" tvg-id="A2.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/fee44d61-2476-40ae-89eb-f51a7428789d.png" ,A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8
 #EXTINF:-1 group-title="BELGESEL" tvg-id="TARİH TV.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/tarihtv.png" ,Tarih TV
@@ -84,7 +84,7 @@ http://65.108.239.207/tarihtv/index.m3u8
 #EXTINF:-1 group-title="BELGESEL" tvg-id="BBC EARTH.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/1280px-BBC_Earth.svg.png" ,BBC earth
 http://66capanoglu.com:8080/live/zehra@senol/15082022/704.ts
 #EXTINF:-1 group-title="BELGESEL" tvg-id="BBC EARTH.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/1280px-BBC_Earth.svg.png" ,Dmax
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 #EXTINF:-1 group-title="BELGESEL" tvg-id="VIASAT HISTORY.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/History%20Logo%20on%20Black%20BG.PNG" ,History
 http://50dg.vfilbox.com:8080/live/zehra@senol/15082022/784.m3u8?token=HxcLURFfE14aVlYFDwMDUABcAVcDVQQEAFFdBwEABVFcU1sDWgFSXQFBTkRKQEBWUFVpXVVHCQcJBElAERBXETtcBxJYFQBXD1dXUxsYEEdYVVMWC1UfEkFZAUBeQQVaUwVBHEBSSRBdEQwHVWtWVkdRVVETX11FXVxJQAsNbQcBWAJeBhULRglBTkRQR0IRCxpiQUMOE2RUXAAJCw5HDQ1eAkMbWF9EeQ0NCFBZEmBYSl1RRQwRHBNSDBYWAkYGRg9BAlQAAkYUQQEJTFpGQUgaDBZlNxEcE1UdFgENQQoLW0EKQFoCEQBBTkRQR21BVEtCRlQEXlVDEl9AVEEeQQlUG28BWF8KXQAWD1ZaQRELGgcWHUdeX19ZEQ0WPEIKABdZElMGBVcNQR8=
 #EXTINF:-1 group-title="BELGESEL" tvg-id="DISCOVERY CHANNEL.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/aaac1290-6d58-4036-b106-a7026a4c1bfc.png" ,Discovery
