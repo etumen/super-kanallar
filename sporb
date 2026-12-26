@@ -163,7 +163,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/31596047.m3u8
 #EXTINF:-1 tvg-name="Smart Spor 2" group-title="Smart Spor",Smart Spor 2
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
