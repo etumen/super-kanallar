@@ -29,7 +29,10 @@ https://vavoo.to/vavoo-iptv/play/66217962033a2d3e9c47f
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/2851539143.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 2-A.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 2-A
 #EXT-X-USER-AGENT:SuperTV
 #EXT-X-REFERER:
@@ -39,12 +42,18 @@ https://vavoo.to/live2/play3/2509466191.m3u8
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/1700595801.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 4.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 4
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/3640906370.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 5.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 5
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
@@ -57,12 +66,18 @@ https://vavoo.to/live2/play3/4000315601.m3u8
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/2832430535.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports Max-2.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports Max-2
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/4017295127.m3u8
 #EXTINF:-1 tvg-name="Cbc Sport" group-title="Ulusal ve Diğer Kanallar",Cbc Sport
 #EXT-X-ORIGIN:https://andro.evrenesoglu101.click
 #EXT-X-REFERER:https://andro.evrenesoglu101.click/
