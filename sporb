@@ -15,7 +15,10 @@
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 1 SD.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 1 SD
-https://vavoo.to/vavoo-iptv/play/2919229346c4e9a95ddb3f
+#EXT-X-USER-AGENT:SuperTV
+#EXT-X-REFERER:
+#EXT-X-ORIGIN:
+https://vavoo.to/live2/play3/662179620.m3u8
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 1-A.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 1-A
 https://vavoo.to/vavoo-iptv/play/5934938605e361d7e0ff0
 #EXTINF:-1 group-title="SporB" tvg-id="BeIN Sports 1-B.tr" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" ,BeIN Sports 1-B
